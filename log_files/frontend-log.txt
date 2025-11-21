@@ -1,0 +1,32 @@
+[INFO] Starting React Development Server...
+[INFO] Loaded .env (REACT_APP_API_URL=http://localhost:5000)
+
+Compiled successfully!
+
+[ROUTE] Navigated to /
+[UI] Home page rendered
+
+[ROUTE] Navigated to /register
+[FORM] Registration submitted for: nikhil@example.com
+[API] POST /auth/register - success
+[UI] Redirecting to login...
+
+[ROUTE] Navigated to /login
+[FORM] Login submitted
+[API] POST /auth/login - success
+[UI] Redirecting to dashboard...
+
+[ROUTE] Navigated to /dashboard
+[API] GET /tasks - success
+[UI] Tasks rendered: 3 items
+
+[FORM] Create task submitted
+[API] POST /tasks - success
+
+[CLICK] Delete task
+[API] DELETE /tasks/678abe4fd92... - success
+
+[ADMIN] Navigated to /admin
+[API] GET /admin/users - success
+[API] GET /admin/users/tasks - success
+[UI] Total Users: 5 | Total Tasks: 14

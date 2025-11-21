@@ -1,0 +1,32 @@
+[INFO] Starting Backend Server...
+[INFO] Loading environment variables from .env
+[INFO] Connecting to MongoDB...
+
+[MONGODB] Connected successfully
+Database: task_manager
+Host: 127.0.0.1
+Port: 27017
+
+[SERVER] Express server started on PORT 5000
+Base URL: http://localhost:5000
+
+[ROUTE] POST /api/v1/auth/register 200 OK
+User registered: nikhil@example.com
+
+[ROUTE] POST /api/v1/auth/login 200 OK
+User logged in: nikhil@example.com
+
+[ROUTE] POST /api/v1/tasks 201 CREATED
+Task created: "Complete assignment"
+
+[ROUTE] GET /api/v1/tasks 200 OK
+Tasks fetched: 3
+
+[ROUTE] DELETE /api/v1/tasks/678abe4fd92... 200 OK
+Task deleted successfully
+
+[ADMIN] GET /api/v1/admin/users 200 OK
+Users fetched: 5
+
+[ADMIN] GET /api/v1/admin/tasks 200 OK
+Total tasks fetched: 14
